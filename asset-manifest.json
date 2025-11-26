@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/mern-imageupload-frontend/static/css/main.04836c21.css",
-    "main.js": "/mern-imageupload-frontend/static/js/main.284f2b90.js",
+    "main.js": "/mern-imageupload-frontend/static/js/main.a1b7dc08.js",
     "static/js/453.d7446e4a.chunk.js": "/mern-imageupload-frontend/static/js/453.d7446e4a.chunk.js",
     "index.html": "/mern-imageupload-frontend/index.html",
     "main.04836c21.css.map": "/mern-imageupload-frontend/static/css/main.04836c21.css.map",
-    "main.284f2b90.js.map": "/mern-imageupload-frontend/static/js/main.284f2b90.js.map",
+    "main.a1b7dc08.js.map": "/mern-imageupload-frontend/static/js/main.a1b7dc08.js.map",
     "453.d7446e4a.chunk.js.map": "/mern-imageupload-frontend/static/js/453.d7446e4a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.04836c21.css",
-    "static/js/main.284f2b90.js"
+    "static/js/main.a1b7dc08.js"
   ]
 }
